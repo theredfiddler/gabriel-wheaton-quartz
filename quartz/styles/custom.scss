@@ -1,3 +1,13 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
+/* side columns: title, search, dark mode, file list, graph, contents, backlinks */
+.sidebar.left,
+.sidebar.right,
+/* extras above and below the page text */
+.breadcrumb-container,
+.content-meta,
+ul.tags,
+footer {
+  display: none !important;
+}
